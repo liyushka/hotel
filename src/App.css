@@ -1,0 +1,70 @@
+.rgh-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--navy);
+  color: var(--white);
+  border-bottom: 2px solid var(--gold);
+}
+.rgh-header-inner {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.rgh-brand { font-weight: 800; letter-spacing: 0.08em; color: var(--gold); font-size: 15px; }
+.rgh-nav { display: flex; gap: 8px; flex-wrap: wrap; }
+.rgh-nav button {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ivory);
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.rgh-nav button.active {
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 700;
+}
+.rgh-hero {
+  background: var(--navy);
+  color: var(--white);
+  border-bottom: 3px solid var(--resort);
+}
+.rgh-hero-grid {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 32px 20px;
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 20px;
+  align-items: stretch;
+}
+.rgh-hero-photo {
+  border-radius: 16px;
+  overflow: hidden;
+  min-height: 360px;
+  border: 2px solid var(--gold);
+}
+.rgh-photo-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+}
+.rgh-photo-strip img { height: 96px; border-radius: 10px; border: 1px solid var(--border); }
+.rgh-footer {
+  background: var(--navy);
+  color: var(--ivory);
+  border-top: 2px solid var(--gold);
+  margin-top: 36px;
+}
+@media (max-width: 900px) {
+  .rgh-hero-grid { grid-template-columns: 1fr; }
+}

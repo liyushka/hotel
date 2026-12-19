@@ -1,0 +1,91 @@
+:root {
+  --navy: #17263B;
+  --gold: #C6A46A;
+  --resort: #1D7874;
+  --sand: #E8DCCB;
+  --ivory: #F5F1E9;
+  --brown: #493A32;
+  --charcoal: #25292E;
+  --white: #FFFFFF;
+
+  --bg: var(--ivory);
+  --surface: var(--white);
+  --surface-2: var(--sand);
+  --text: var(--charcoal);
+  --muted: var(--brown);
+  --border: #D8CCB9;
+}
+
+[data-theme="dark"] {
+  --bg: #0F1A2B;
+  --surface: #17263B;
+  --surface-2: #203552;
+  --text: #F5F1E9;
+  --muted: #D8CCB9;
+  --border: #2F486A;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+a { color: inherit; text-decoration: none; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.rgh-wrap { max-width: 1220px; margin: 0 auto; padding: 28px 20px; }
+.rgh-grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.rgh-grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.rgh-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+}
+.rgh-btn {
+  border: 0;
+  border-radius: 10px;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 700;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+.rgh-btn-teal {
+  border: 0;
+  border-radius: 10px;
+  background: var(--resort);
+  color: var(--white);
+  font-weight: 600;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+.rgh-btn-ghost {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text);
+  padding: 9px 14px;
+  cursor: pointer;
+}
+.rgh-input, .rgh-select {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--text);
+  padding: 10px 12px;
+}
+.rgh-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--navy);
+}
